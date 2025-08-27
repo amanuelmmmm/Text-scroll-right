@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text animation</title>
+    <link rel="stylesheet" href="text animation.css">
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <img src="fire.png" class="logo" >
+
+            <ul style=" position: relative;
+    z-index: 2;">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Places</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <h1 class="title"> Mekelle </h1>
+        <div id="focus"></div>
+
+    </div>
+
+    <script>
+
+let focus = document.getElementById("focus");
+
+let focusHalfWidth = focus.offsetWidth / 2;
+let focusHalfHeight = focus.offsetHeight / 2;
+
+document.onmousemove = function(e) {
+    focus.style.left = (e.pageX - focusHalfWidth) + "px";
+    focus.style.top = (e.pageY - focusHalfHeight) + "px";
+};
+
+
+    </script>
+
+
+</body>
+</html>
